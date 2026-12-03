@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="fill" x1="0" y1="308" x2="0" y2="552" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fill)" fill-rule="evenodd" d="M400.00 348.00C400.00 421.44 422.28 450.00 479.56 450.00C422.28 450.00 400.00 478.56 400.00 552.00C400.00 478.56 377.72 450.00 320.44 450.00C377.72 450.00 400.00 421.44 400.00 348.00ZM548.00 308.00C548.00 339.68 557.61 352.00 582.32 352.00C557.61 352.00 548.00 364.32 548.00 396.00C548.00 364.32 538.39 352.00 513.68 352.00C538.39 352.00 548.00 339.68 548.00 308.00Z"/>
+</svg>

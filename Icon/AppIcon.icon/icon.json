@@ -1,0 +1,90 @@
+{
+  "fill" : {
+    "linear-gradient" : [
+      "extended-srgb:0.33333,0.80000,1.00000,1.00000",
+      "extended-srgb:0.03922,0.41961,0.96078,1.00000"
+    ]
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "glass" : true,
+          "image-name" : "broom-bristles.svg",
+          "name" : "Bristles"
+        },
+        {
+          "glass" : true,
+          "image-name" : "broom-band.svg",
+          "name" : "Band"
+        },
+        {
+          "glass" : true,
+          "image-name" : "broom-handle.svg",
+          "name" : "Handle"
+        }
+      ],
+      "name" : "Broom",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    },
+    {
+      "layers" : [
+        {
+          "glass" : true,
+          "image-name" : "sparkles.svg",
+          "name" : "Sparkles"
+        }
+      ],
+      "name" : "Sparkles",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    },
+    {
+      "layers" : [
+        {
+          "glass" : false,
+          "image-name" : "macbook-screen.svg",
+          "name" : "Screen"
+        },
+        {
+          "glass" : true,
+          "image-name" : "macbook-lid.svg",
+          "name" : "Lid"
+        },
+        {
+          "glass" : true,
+          "image-name" : "macbook-base.svg",
+          "name" : "Base"
+        }
+      ],
+      "name" : "MacBook",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}

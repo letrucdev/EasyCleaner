@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "name": "Debug EasyCleaner",
+            "target": "EasyCleaner",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug EasyCleaner"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "name": "Release EasyCleaner",
+            "target": "EasyCleaner",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release EasyCleaner"
+        }
+    ]
+}
